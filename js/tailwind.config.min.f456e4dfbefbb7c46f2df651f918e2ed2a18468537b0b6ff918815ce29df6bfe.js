@@ -1,0 +1,1 @@
+tailwind.config={theme:{extend:{fontFamily:{sans:["-apple-system","BlinkMacSystemFont",'"Segoe UI"',"Roboto","Helvetica Neue","Inter","Hiragino Sans","Noto Sans JP","Yu Gothic","Meiryo","sans-serif"]}}},plugins:[]}
